@@ -2,7 +2,7 @@
 
 A hybrid machine learning and generative AI analysis of 24,800+ McDonald's customer reviews across 40 US stores.
 
-**[View the notebook →](sentiment_analysis_ai.ipynb)**
+**[View the notebook →](sentiment_analysis.ipynb)**
 
 ## The problem
 
